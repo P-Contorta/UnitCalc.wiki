@@ -8,6 +8,7 @@ The goal of this library is to provide a units aware math interface is similar t
 
 
 * [Supported Units](https://github.com/P-Contorta/UnitCalc/wiki/Units-and-how-to-create-them)
-* [Unit Prefixes](https://github.com/P-Contorta/UnitCalc/wiki/SI-unit-prefixes
+
+* [Unit Prefixes](https://github.com/P-Contorta/UnitCalc/wiki/SI-unit-prefixes)
 
 Would you like to contribute? Please checkout the CONTRIBUTING.md file and/or checkout the [contributing wiki](https://github.com/P-Contorta/UnitCalc/wiki/Contributing).
