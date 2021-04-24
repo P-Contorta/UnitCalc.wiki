@@ -8,7 +8,7 @@ Below is a list of the currently supported unit types and the strings that can b
 * Distance
   * meter -> "M","m", "Meter", "Meters", "meter", "meters"
   * inch -> "In", "in", "Inch", "inch", "Inches", "inches"
-  * foot -> "Ft", "ft", "foot"
+  * foot -> "Ft", "ft", "Foot", "foot", "Feet", "feet"
   * mile -> "Mi", "mi", "Mile", "mile", "Miles", "miles"
 
 * Luminosity
